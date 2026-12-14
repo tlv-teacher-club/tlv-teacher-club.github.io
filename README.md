@@ -5,3 +5,6 @@ full-screen `<iframe credentialless>`. Apps Script shows "Sorry, unable to open 
 browser signed in to several Google accounts; a credentialless frame loads with no cookies, so it opens.
 A plain iframe does NOT fix Chrome. Only the query string (`p`, `t`, `fill`, `admin`) is passed on; the
 `/exec` base is fixed in the file (a new deployment id → change `EXEC`). The root page forwards to `form/`.
+
+`admin/index.html` is the admin page's own address (`/admin/`): the same frame, always on `EXEC?admin`.
+It passes nothing from the query. A new deployment id → change `EXEC` in BOTH files.
